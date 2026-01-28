@@ -1,0 +1,15 @@
+[project]
+name = "mcmc-decryption"
+version = "0.0.1"
+dependencies = [
+	"numpy",
+	"matplotlib"
+]
+description = "This package implements various functions required for decrypting an encrypted text using Markov Chain Monte Cristo samplers."
+authors = [
+	{name = "Aishani Pradhan", email = "aishanip@andrew.cmu.edu"},
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
