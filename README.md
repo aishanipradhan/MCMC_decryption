@@ -8,16 +8,28 @@ Classical substitution ciphers are easy to describe but hard to break using brut
 This project uses **MCMC sampling** to explore the space of possible decryptions and converge toward the most likely plaintext.
 
 The algorithm iteratively proposes small changes to a candidate decryption, evaluates their likelihood, and accepts or rejects them according to MCMC rules.
+
 ---
 
 ## Repository Structure
+```
 .
-├── driver.py # Main entry point for running decryption
-├── modules/ # Supporting modules for scoring and MCMC logic
-├── some_text_encrypted.txt # Example encrypted input text
-├── wh.txt # Additional text data from Wuthering Heights
-├── pyproject.toml # Project configuration / metadata
+├── driver.py                  # Main entry point for running decryption
+├── modules/                   # Core MCMC decryption logic
+│   ├── __init__.py            # Marks modules as a Python package
+│   ├── preprocessing.py       # Text cleaning and normalization
+│   ├── bigrams.py             # Bigram language model and scoring
+│   ├── permutation.py         # Substitution key (permutation) handling
+│   ├── decryption.py          # Applies permutation to decrypt text
+│   ├── test_bigrams.py        # Tests for bigram scoring
+│   ├── test_permutation.py    # Tests for permutation logic
+│   ├── test_decryption.py     # Tests for decryption correctness
+│   ├── test_preprocessing.py  # Tests for text preprocessing
+├── some_text_encrypted.txt    # Example encrypted input text
+├── wh.txt                     # Additional text data from *Wuthering Heights*
+├── pyproject.toml             # Project configuration / metadata
 └── README.md
+```
 
 
 ## Modules Overview
